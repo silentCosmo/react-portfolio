@@ -5,20 +5,23 @@ import NovaFrame from "../assets/novaframe.png";
 import Movieapp from "../assets/movieapp.png";
 import Netflix from "../assets/netflix.png";
 import YouTube from "../assets/youtube.png";
-import Calc from "../assets/calculator.png";
-import Qleads from "../assets/qleads.png";
-import Seti from "../assets/seticss1.png";
 import Whisplay from "../assets/whisplay.png";
-import Helbeku from "../assets/helbeku.png";
+import Gamefolio from "../assets/gamefolio.png"
 import FlixClub from "../assets/flixclub.png";
-import Cyber from "../assets/cyber.png";
+import Helbeku from "../assets/helbeku.png";
+import Dzember from "../assets/dzember.png";
 import Sevana from "../assets/sevana.png";
+import EcomAPI from "../assets/ecom.png";
+import Qleads from "../assets/qleads.png";
+import Thulli from "../assets/thulli.png";
+import Cyber from "../assets/cyber.png";
 import Space from "../assets/space.png";
 import Soque from "../assets/soque.png";
 import Bizco from "../assets/bizco.png";
 import Shop from "../assets/shopsyi.png";
-import Thulli from "../assets/thulli.png";
 import Todo from "../assets/todo.png";
+import Calc from "../assets/calculator.png";
+import Seti from "../assets/seticss1.png";
 import Old from "../assets/old.png";
 import Iiq from "../assets/iiq.png";
 
@@ -40,6 +43,30 @@ export const ProjectList = [
     url: "https://whisplay.vercel.app",
     github: "https://github.com/silentCosmo/whisplay",
     description: `Whisplay is a sleek and modern music streaming app featuring 10 dynamic audio visualizers, playlist, queue system, shuffle and repeat modes, and smooth UI transitions. Designed for an immersive and intuitive experience, Whisplay blends stunning visuals with seamless performance in a fully responsive PWA.`,
+  },
+  {
+  name: "Game Portfolio",
+  image: Gamefolio,
+  skills: "Next.js, Google Authentication, Admin Dashboard, Dynamic Project Management, Interactive Hero Carousel, Responsive UI/UX",
+  url: "https://silentcosmo.vercel.app",
+  gitHub: "https://github.com/silentCosmo/gameFolio",
+  description: `An interactive game development portfolio featuring a dynamic hero carousel and dedicated project showcases. Includes a secure admin panel with Google authentication, allowing the administrator to manage and update project content without modifying the source code. Built with a focus on immersive presentation, responsive design, and streamlined content management.`,
+  },
+  {
+  name: "Dzember Ecom",
+  image: Dzember,
+  skills: "E-commerce, Product Catalog, Order Management, Payment Integration, Responsive UI/UX",
+  url: "https://dzember.vercel.app",
+  github: "https://github.com/silentCosmo/Dzember",
+  description: `Dzember is a modern curated e-commerce platform built around products inspired by entertainment, pop culture, internet trends, creativity, and everyday interests. It features a thoughtfully designed storefront with product discovery, featured collections, product listings, secure checkout, and order tracking. The platform focuses on combining a minimal shopping experience with a distinctive brand identity and streamlined customer journey.`,
+  },
+  {
+  name: "E-commerce REST API",
+  image: EcomAPI,
+  skills: "Node.js, Express.js, MongoDB, Mongoose, JWT Authentication, REST API, MongoDB Transactions",
+  url: "https://github.com/silentCosmo/ecom-api/blob/main/README.md",
+  github: "https://github.com/silentCosmo/ecom-api",
+  description: `A comprehensive e-commerce backend API built with Node.js, Express.js, and MongoDB. Features role-based authentication, unlimited-depth nested category management, product catalogues with search and filtering, and customer order processing. Implements MongoDB transactions for atomic stock deduction and restoration, alongside centralized error handling, authentication rate limiting, and request logging. Includes API documentation through a Postman collection.`,
   },
   {
     name: "Quantum Leads",
@@ -101,10 +128,10 @@ export const ProjectList = [
   {
     name: "Helbeku",
     image: Helbeku,
-    skills: "Next.js, Realtime database, Analytics & SEO",
+    skills: "Next.js, Real-time Matching, Interest-Based Discovery, Audio & Video Calling, Firebase, Analytics & SEO",
     url: "https://helbeku.vercel.app",
     github: "https://github.com/silentCosmo/helbeku",
-    description: `Helbeku is a free and engaging platform for meeting new people through chats. Discover a fun way to connect with strangers`,
+    description: `Helbeku is a free, no-signup social discovery platform that helps people connect with strangers based on shared interests. Users can discover and match with others through interest-based matching and instantly start real-time conversations without creating an account. The platform includes live text chat alongside audio and video calling features, creating multiple ways for people to interact. Built with real-time user presence and server-side matching logic, Helbeku focuses on making spontaneous social connections simple and accessible.`,
   },
   {
     name: "Sevana-mvp",
